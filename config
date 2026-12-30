@@ -1,0 +1,14 @@
+width=560
+height=400
+location=center
+prompt=Search
+insensitive=true
+matching=fuzzy
+allow_images=true
+image_size=22
+no_actions=true
+hide_scroll=true
+gtk_dark=true
+term=kitty
+key_down=Down,Ctrl-j
+key_up=Up,Ctrl-k
